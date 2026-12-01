@@ -1,0 +1,22 @@
+# Build outputs
+tanglishc
+tanglishc.exe
+*.o
+*.obj
+*.ll
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+*.dylib
+
+# Test scratch
+tests/cases/*.exe
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
